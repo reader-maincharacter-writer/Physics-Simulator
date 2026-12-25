@@ -18,7 +18,7 @@ potential = st.multiselect(
     "Electric",
     "Magnetic Dipole"
     "Custom"
-  ]
+  ])
 
 
 
