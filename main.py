@@ -7,4 +7,4 @@ v = st.number_input("Velocity")
 
 T = 1/2 * m * v**2
 
-Print("T=" T)
+Print("T=", T)
