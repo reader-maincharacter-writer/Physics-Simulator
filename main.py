@@ -10,6 +10,8 @@ T = 1/2 * m * v**2
 
 st.write("T = ", T)
 
+
+st.title("Potential Energy")
 potential = st.select(
   "Select Potential Energy",
   [
