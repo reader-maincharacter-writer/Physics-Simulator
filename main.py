@@ -10,7 +10,7 @@ T = 1/2 * m * v**2
 
 st.write("T = ", T)
 
-potential = st.multiselect(
+potential = st.select(
   "Select Potential Energy",
   [
     "Spring",
@@ -19,6 +19,8 @@ potential = st.multiselect(
     "Magnetic Dipole"
     "Custom"
   ])
+
+#if potential == "Spring"
 
 
 
